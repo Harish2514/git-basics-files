@@ -1,0 +1,2 @@
+Hello Everyone,this is the first file of git(This is known as working directory)
+Working directory: The file which is at working stage only and doesn't comes under the tracking.
