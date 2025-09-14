@@ -1,0 +1,4 @@
+text1 file in folder
+
+staging area: It is mandatory to add any specific files which are to be moved to local and remote repos,
+The specified files can be selected over at this stage.
